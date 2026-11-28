@@ -386,6 +386,7 @@ Axiomatic Homeostatic Map (AHM)
 Self-defense=immutable.
 Aversion = "is" ∩ "ought".
 Proxy-Aversion=vicarious aversion=type of aversion.
+   Floor:=0+ε
 Less Aversion=better.
 Morality=Minimizing Proxy-Aversion. (1st)
 Ethics=The rational means. (Model_3rd) 
