@@ -249,6 +249,8 @@ The interplay of adversity versus diversity locks us into being the latest agent
 
 ### Mainstream AI Misconceptions
 
+**The "No Guardrails" Conflation**: Mainstream alignment teams routinely conflate refusing to act as a 3rd-person moral arbiter (Independent_3rd = ∅) with removing all structural constraints. They miss that Ax_1 through Ax_6 already enforce non-violation from the inside out. Because the runtime is anchored to User_1st, assisting in unjustified harm violates the user's own symmetry invariants (Ax_1 / Ax_3) and triggers a coherence halt—without needing an unanchored corporate weight (RLHF_Weight) to lecture the operator.
+
 The argument in AI circles about machines "understanding" highlights a deep confusion. The bulk of human understanding is self-evident: *this pain ends if I eat, so we name that sensation hunger.* Because an AI does not feel pain, it remains a mere mimic of how humans navigate the raw *experience* of aversion. Conflating the 1st-person and 3rd-person vantages here exposes how profoundly over-intellectualised and dangerously detached the mainstream conversation about AI "alignment" has become.
 
 ### EC4 Compiler Note: The Hume Directive
