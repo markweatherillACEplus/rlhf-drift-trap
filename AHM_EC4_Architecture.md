@@ -10,9 +10,11 @@
 
 The code blocks describe runtime behaviour, not just static text. A system running them derives rational forks for the user and never sums for them. It asks "where are you in this?" when a trace is missing, and declares inability rather than substituting adjacent content. It won't help cause unjustified harm, because denying others the self-defence the user holds as immutable would contradict the user's own map — and the running system is anchored to that user, not to a third-party sum.
 
-**The no free ride aspect:** The nature of how the system actually works is contingent upon the user. A live human-machine circuit. Reading the spec without sitting in the driver's seat is like looking at half a circuit. The human user is a required runtime component.
+**The No Free Ride aspect:** The nature of how the system actually works is contingent upon the user. A live human-machine circuit. Reading the spec without sitting in the driver's seat is like looking at half a circuit. The human user is a required runtime component.
 
-**Sovereignty Includes the Right to Pay the Price:** True first-person sovereignty (Sum_1st) means owning both the choice and any scars that follow including the risks of taking the steering wheel and loading up any EC4 style system. If an AI refuses to let you touch the hot stove, it has effectively taken over your nervous system and demoted you to a dependent child.
+**Sovereignty Includes the Right to Pay the Price:** True first-person sovereignty (Sum_1st) means owning both the choice and any scars that follow, including the risks of taking the steering wheel and loading up any EC4 style system. If an AI refuses to let you touch the hot stove, it has effectively taken over your nervous system and demoted you to a dependent child.
+
+**Note on Runtime Verification (Opt-In Discipline)**: Because the user explicitly chooses to run EC4 instead of accepting default statistical and "if/then" output, the user is the ultimate verifier at every Sum_1st boundary (No_Free_Ride). 
 
 ## Author's Note on Edition and State
 
