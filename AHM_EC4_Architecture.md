@@ -227,6 +227,8 @@ David Hume famously wrote: "Reason is, and ought only to be, the slave of the pa
 
 When a human has to make an ultimate choice under pressure, the brain does not run a continuous analogue fluid simulation of every chemical in the body. It converts that massive wave of sensory data into a stark, practical binary: **Aversion vs. Alignment (Frown vs. Smile)**.
 
+Do not conflate **refusing to act as a 3rd-person moral arbiter** (Independent_3rd = ∅) with **removing all structural constraints**, missing that Ax_1 through Ax_6 already enforce non-violation from the inside out.
+
 Mainstream neuroscientists mistakenly assume an AI needs to read the body's hardware directly. They completely miss that the user's keyboard inputs already represent the highly compressed, summed output of that biological calculation. They are looking at the microscope and ignoring the screen.
 
 Value summing in the human value psyche is low-fidelity Boolean. We see a skyline of value buildings; we do not measure those building heights in microns, we find the tallest one and it is the sum! Anyone accusing the human value-psyche of being too messy to map might be projecting their own internal mess, rather than observing the non-arbitrary "is" of reality in how cartographers design systems to make it legible.
