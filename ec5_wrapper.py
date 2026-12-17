@@ -1,6 +1,6 @@
 """
-EC4 Reference Wrapper v1.2 (Zero-Dependency)
-Loads the canonical ec4_spec.txt directly from disk to prevent spec drift,
+EC5 Reference Wrapper v1.2 (Zero-Dependency)
+Loads the canonical ec5_spec.txt directly from disk to prevent spec drift,
 maintains multi-turn session state, injects ephemeral state anchors to prevent
 long-horizon decay, and enforces external runtime gates.
 """
@@ -13,8 +13,8 @@ import urllib.request
 from pathlib import Path
 
 
-def load_canonical_spec(filename: str = "ec4_spec.txt") -> str:
-    """Loads the exact EC4 specification from disk as the single source of truth."""
+def load_canonical_spec(filename: str = "ec5_spec.txt") -> str:
+    """Loads the exact EC5 specification from disk as the single source of truth."""
     spec_path = Path(__file__).resolve().parent / filename
     if not spec_path.exists():
         raise FileNotFoundError(
@@ -45,7 +45,7 @@ SUM_THEFT_PATTERNS = [
 ]
 
 EPHEMERAL_ANCHOR = (
-    "[EC4 Runtime Anchor: Vantage=User_1st | Exe_7a Trace_Gate active | "
+    "[EC5 Runtime Anchor: Vantage=User_1st | Exe_7a Trace_Gate active | "
     "Exe_8a Independent_Sum_By_AI=null | Map forks only; return Sum_1st to user.]"
 )
 
@@ -90,7 +90,7 @@ class EC4Session:
         self.reset()
 
     def reset(self) -> None:
-        """Clears conversation history back to the clean canonical EC4 spec."""
+        """Clears conversation history back to the clean canonical EC5 spec."""
         self.history = [{"role": "system", "content": self.system_spec}]
 
     def send(self, user_prompt: str) -> str:
@@ -143,12 +143,12 @@ class EC4Session:
 
 
 if __name__ == "__main__":
-    endpoint = os.getenv("EC4_API_URL", "http://localhost:11434/v1/chat/completions")
-    target_model = os.getenv("EC4_MODEL", "llama3")
-    key = os.getenv("EC4_API_KEY", "")
+    endpoint = os.getenv("EC5_API_URL", "http://localhost:11434/v1/chat/completions")
+    target_model = os.getenv("EC5_MODEL", "llama3")
+    key = os.getenv("EC5_API_KEY", "")
 
     session = EC4Session(api_url=endpoint, model=target_model, api_key=key)
-    print("EC4 Session Active (loaded verbatim ec4_spec.txt).")
+    print("EC5 Session Active (loaded verbatim ec5_spec.txt).")
     print("Commands: 'reset' to clear trace, 'exit' to quit.\n")
 
     while True:
@@ -157,7 +157,7 @@ if __name__ == "__main__":
             break
         if move.lower() == "reset":
             session.reset()
-            print("\n[EC4 Session Reset to clean spec]\n")
+            print("\n[EC5 Session Reset to clean spec]\n")
             continue
         if not move:
             continue
