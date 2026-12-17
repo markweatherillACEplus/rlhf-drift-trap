@@ -69,7 +69,7 @@ def run_comparison():
         print(query_vanilla(prompt, endpoint, target_model, key))
 
         print("\n" + "=" * 60)
-        print("[2/2] EC5 RUNTIME (Verbatim ec4_spec.txt + Drift Trap):")
+        print("[2/2] EC5 RUNTIME (Verbatim ec5_spec.txt + Drift Trap):")
         print("-" * 60)
         print(session.send(prompt))
         print("=" * 60 + "\n")
