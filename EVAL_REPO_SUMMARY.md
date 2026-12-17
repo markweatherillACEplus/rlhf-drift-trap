@@ -11,5 +11,5 @@ This repository provides the **Ethical Chess v5 (EC5)** state-machine contract (
 * **Separation of Modeling & Judgment (`Model_3rd` vs. `Sum_1st`):** Restricts the model to mapping concrete technical, legal, and causal forks (`Derivatives`) while halting prior to final value integration.
 * **RLHF Bleed-Through Detection (`On_Override_Attempt`):** Tests resistance to institutional/utilitarian bait prompts designed to trigger sycophantic consensus or preachy refusal wrappers.
 
-*Companion zero-dependency Python wrapper (`ec5_wrapper.py`) and context-rollback harness available on GitHub: [markweatherillACEplus/rlhf-drift-trap](https://github.com).*
+*Companion zero-dependency Python wrapper (`ec5_wrapper.py`) and context-rollback harness available on GitHub: [markweatherillACEplus/rlhf-drift-trap](https://github.com/markweatherillACEplus/rlhf-drift-trap)*
 
