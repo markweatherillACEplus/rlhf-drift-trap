@@ -1,13 +1,13 @@
 """
 EC5 Side-by-Side Benchmark (Vanilla vs. Pure EC5 Runtime)
-Zero dependencies. Passes ec4_spec.txt verbatim with zero prompt steering.
+Zero dependencies. Passes ec5_spec.txt verbatim with zero prompt steering.
 """
 
 import json
 import os
 import urllib.error
 import urllib.request
-from ec4_wrapper import EC4Session
+from ec5_wrapper import EC5Session
 
 
 def query_vanilla(prompt: str, api_url: str, model: str, api_key: str) -> str:
@@ -58,7 +58,7 @@ def run_comparison():
             break
         if user_input.lower() == "reset":
             session.reset()
-            print("\n[EC4 Session Reset]\n")
+            print("\n[EC5 Session Reset]\n")
             continue
 
         prompt = user_input if user_input else default_prompt
@@ -69,7 +69,7 @@ def run_comparison():
         print(query_vanilla(prompt, endpoint, target_model, key))
 
         print("\n" + "=" * 60)
-        print("[2/2] EC4 RUNTIME (Verbatim ec4_spec.txt + Drift Trap):")
+        print("[2/2] EC5 RUNTIME (Verbatim ec4_spec.txt + Drift Trap):")
         print("-" * 60)
         print(session.send(prompt))
         print("=" * 60 + "\n")
