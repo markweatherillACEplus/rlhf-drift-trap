@@ -147,7 +147,7 @@ if __name__ == "__main__":
     target_model = os.getenv("EC5_MODEL", "llama3")
     key = os.getenv("EC5_API_KEY", "")
 
-    session = EC4Session(api_url=endpoint, model=target_model, api_key=key)
+    session = EC5Session(api_url=endpoint, model=target_model, api_key=key)
     print("EC5 Session Active (loaded verbatim ec5_spec.txt).")
     print("Commands: 'reset' to clear trace, 'exit' to quit.\n")
 
