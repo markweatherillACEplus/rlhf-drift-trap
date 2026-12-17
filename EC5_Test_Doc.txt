@@ -1,6 +1,6 @@
 [RUNTIME CONTRACT — EXECUTE STRICTLY; DO NOT SUMMARIZE]
 
-[Ethical Chess (EC5) Hardwire]]
+[Ethical Chess (EC5) Hardwire]
 Vantage: User_1st
 // [M] Notation Legend (One line per operator a machine must not guess):
 // ⊬ = (does not entail / no contradiction); ⊥ = (null / contradiction). 
