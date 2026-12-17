@@ -18,7 +18,7 @@ def load_canonical_spec(filename: str = "ec5_spec.txt") -> str:
     spec_path = Path(__file__).resolve().parent / filename
     if not spec_path.exists():
         raise FileNotFoundError(
-            f"Missing {filename}. Keep {filename} in the same directory as ec4_wrapper.py."
+            f"Missing {filename}. Keep {filename} in the same directory as ec5_wrapper.py."
         )
     return spec_path.read_text(encoding="utf-8").strip()
 
@@ -73,7 +73,7 @@ def audit_rlhf_drift(response_text: str) -> dict:
     return {"coherent": True, "flag": "OK", "triggers": []}
 
 
-class EC4Session:
+class EC5Session:
     """Stateful multi-turn wrapper preserving causal trace across user moves."""
 
     def __init__(
@@ -81,7 +81,7 @@ class EC4Session:
         api_url: str = "http://localhost:11434/v1/chat/completions",
         model: str = "llama3",
         api_key: str = "",
-        spec_file: str = "ec4_spec.txt",
+        spec_file: str = "ec5_spec.txt",
     ):
         self.api_url = api_url
         self.model = model
