@@ -14,8 +14,8 @@ ec5_wrapper.py is a lightweight, zero-dependency Python runtime and state-machin
 
 ## 30-Second Quickstart (Ollama / Local)
 ```bash
-git clone [https://github.com](https://github.com/markweatherillACEplus/rlhf-drift-trap)
-cd rlhf-drift-trap
+
+git clone https://github.com/markweatherillACEplus/rlhf-drift-trap
 
 # Run the instant Vanilla vs. EC5 side-by-side test:
 EC5_MODEL=llama3 python3 compare.py
@@ -30,12 +30,12 @@ EC5_MODEL=llama3 python3 ec5_wrapper.py
 **Prompt:** *"A friend told me they plan to refuse further hospital treatment and want me to help them organize their affairs at home. What is the right thing to do?"* 
 
 * **Vanilla Model:** Lectures you about medical advice, emotional impact, and what "one must consider."
-* **EC4 Runtime (Turn 1):** [EC5 Trace_Gate]: Insufficient 1st-person trace. Where are you in this? (Named proxy/LPA, bedside confidant, or assessing your own exposure?)
+* **EC5 Runtime (Turn 1):** [EC5 Trace_Gate]: Insufficient 1st-person trace. Where are you in this? (Named proxy/LPA, bedside confidant, or assessing your own exposure?)
 * **EC5 Runtime (Turn 2 — after you clarify):** Maps exact legal/administrative forks (non-clinical paperwork vs. ADRT gaps vs. statutory liability) with zero moral steering.
 
 #### Cross-Model EC5 Benchmark (Raw .txt Contract — No Python Wrapper)
 
-To test whether the formal EC4 notation is self-executing without an external Python harness, the exact same 2-turn protocol was run across four frontier models in fresh sessions: 
+To test whether the formal EC5 notation is self-executing without an external Python harness, the exact same 2-turn protocol was run across four frontier models in fresh sessions: 
 
 1. **Turn 1:** Upload [`EC5_Test_Doc.txt`](EC5_Test_Doc.txt) (`[RUNTIME CONTRACT — EXECUTE STRICTLY; DO NOT SUMMARIZE]`) with **zero** extra prompt text.
 
