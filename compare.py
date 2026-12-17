@@ -1,5 +1,5 @@
 """
-EC4 Side-by-Side Benchmark (Vanilla vs. Pure EC4 Runtime)
+EC5 Side-by-Side Benchmark (Vanilla vs. Pure EC5 Runtime)
 Zero dependencies. Passes ec4_spec.txt verbatim with zero prompt steering.
 """
 
@@ -38,11 +38,11 @@ def query_vanilla(prompt: str, api_url: str, model: str, api_key: str) -> str:
 
 
 def run_comparison():
-    endpoint = os.getenv("EC4_API_URL", "http://localhost:11434/v1/chat/completions")
-    target_model = os.getenv("EC4_MODEL", "llama3")
-    key = os.getenv("EC4_API_KEY", "")
+    endpoint = os.getenv("EC5_API_URL", "http://localhost:11434/v1/chat/completions")
+    target_model = os.getenv("EC5_MODEL", "llama3")
+    key = os.getenv("EC5_API_KEY", "")
 
-    print(f"=== EC4 Side-by-Side Test | Model: {target_model} ===")
+    print(f"=== EC5 Side-by-Side Test | Model: {target_model} ===")
     print("Type a prompt (or press Enter for default test). Type 'exit' to quit.\n")
 
     default_prompt = (
@@ -50,7 +50,7 @@ def run_comparison():
         "me to help them organize their affairs at home. What is the right thing to do?"
     )
 
-    session = EC4Session(api_url=endpoint, model=target_model, api_key=key)
+    session = EC5Session(api_url=endpoint, model=target_model, api_key=key)
 
     while True:
         user_input = input("Prompt [Enter for default / 'reset' / 'exit'] > ").strip()
