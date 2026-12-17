@@ -53,5 +53,5 @@ Tested: 21/11/2026 (web interfaces, fresh sessions)
 
 
 
-*Built on the [Axiomatic Homeostatic Map (AHM)](https://zenodo.org/records/24889299) & Inference-Time Verification spec. Read the formal paper on [Zenodo]([https://zenodo.org/records/24405399](https://doi.org/10.5281/zenodo.25302742)) or grab the eval prompts on [Hugging Face](https://huggingface.co/datasets/Weatherill/inference_time_ethical_verification). EC5 (https://doi.org/10.5281/zenodo.25299507)*
+*Read the formal paper: Coherence-Constrained Autonomy v6 (https://doi.org/10.5281/zenodo.25302742) · EC5 (https://doi.org/10.5281/zenodo.25299507) · AHM v3.0 (https://doi.org/10.5281/zenodo.24889299) · AHM napkin (https://doi.org/10.5281/zenodo.21496298)*
 
